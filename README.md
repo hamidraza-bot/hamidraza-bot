@@ -7,6 +7,7 @@
 *I build intelligent software with curiosity and consistency — blending fundamentals with modern AI-native workflows.*
 
 [![Fiverr](https://img.shields.io/badge/Fiverr-hamid__buildai-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/hamid_buildai)
+[![Upwork](https://img.shields.io/badge/Upwork-Hamid%20Raza-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~016420d484c7f28d4f)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hamid%20Raza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamid-raza-b4338938a)
 [![Email](https://img.shields.io/badge/Email-hamidgujjar.0017%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamidgujjar.0017@gmail.com)
 [![Followers](https://img.shields.io/github/followers/hamidraza-bot?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hamidraza-bot)
@@ -28,7 +29,17 @@ My goal is to grow into an **AI-focused Software Engineer** and build intelligen
 - 🔍 **Lead automation** — business-listings scraping, enrichment, and outreach pipelines
 - 🌐 **Websites with AI built in** — landing pages and demos with working chatbots and automations
 
-> 💼 I'm also a seller on **Fiverr**, offering AI chatbot development and business automation services.
+> 💼 I'm also a seller on **Fiverr**, offering AI chatbot development and business automation services — and a freelancer on **[Upwork](https://www.upwork.com/freelancers/~016420d484c7f28d4f)**.
+
+---
+
+## 🌟 Featured: Aria — AI Voice Receptionist (Full System)
+
+My best project so far: a **complete AI voice receptionist system** for local service businesses. A caller or visitor chats, Aria answers, books the appointment, and logs everything — 24/7.
+
+- 🖥️ **Runnable demo server** (Python, zero dependencies) — live chat, booking with reference numbers, simulated calls, call-log dashboard
+- ⚙️ **Production n8n workflow** — Webhook → AI Agent → Google Sheets → Gmail summary
+- 🔗 **[Try the live demo](https://muse.ai/s/ai-receptionist-demo-bo6xruxzxjxzxz7xl/MFHMIoRafwIkYWJbyn6NgwLPnq03uU6PE797n4mp13U)** · 💻 **[Source code](https://github.com/hamidraza-bot/Ai-lead-bot)**
 
 ---
 
@@ -78,7 +89,7 @@ My goal is to grow into an **AI-focused Software Engineer** and build intelligen
 | Project | What it is | Stack |
 |---|---|---|
 | [n8n-ai-automation-templates](https://github.com/hamidraza-bot/n8n-ai-automation-templates) | Production-style n8n workflow templates: AI lead capture, voice receptionist, listings scraper, inventory sync | n8n, OpenAI, Google Sheets |
-| [Ai-lead-bot](https://github.com/hamidraza-bot/Ai-lead-bot) | 🚧 AI lead capture + voice receptionist system for local service businesses | Python, n8n, OpenAI |
+| [Ai-lead-bot](https://github.com/hamidraza-bot/Ai-lead-bot) | ⭐ **Aria — AI Voice Receptionist (Full System)**: runnable demo server, live chat + booking, simulated calls, n8n workflow — [try it live](https://muse.ai/s/ai-receptionist-demo-bo6xruxzxjxzxz7xl/MFHMIoRafwIkYWJbyn6NgwLPnq03uU6PE797n4mp13U) | Python, n8n, OpenAI |
 | [1-way-heating-air](https://github.com/hamidraza-bot/1-way-heating-air) | HVAC demo website with FAQ chatbot, guided service-request flow & n8n lead webhook | HTML, CSS, JavaScript, n8n |
 | [TextSumrizerTxon](https://github.com/hamidraza-bot/TextSumrizerTxon) | AI text summarizer CLI — one-sentence summary + 3 key takeaways | Python, OpenAI, Hugging Face |
 | [hamidGTA-Style-Portfolio](https://github.com/hamidraza-bot/hamidGTA-Style-Portfolio) | Playable neon-noir, game-style developer portfolio with HUD navigation | React, TypeScript, Vite |
@@ -128,6 +139,7 @@ My goal is to grow into an **AI-focused Software Engineer** and build intelligen
 Need an **AI chatbot**, a **voice receptionist**, or an **n8n automation** for your business? Let's talk:
 
 - 🛒 **Fiverr:** [fiverr.com/hamid_buildai](https://www.fiverr.com/hamid_buildai)
+- 💼 **Upwork:** [upwork.com/freelancers/~016420d484c7f28d4f](https://www.upwork.com/freelancers/~016420d484c7f28d4f) — AI Automation Engineer · $20/hr
 - 💼 **LinkedIn:** [linkedin.com/in/hamid-raza-b4338938a](https://www.linkedin.com/in/hamid-raza-b4338938a) — 1,320 followers
 - ✉️ **Email:** [hamidgujjar.0017@gmail.com](mailto:hamidgujjar.0017@gmail.com)
 
