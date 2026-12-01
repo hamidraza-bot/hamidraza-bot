@@ -1,14 +1,14 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=900&lines=Hi+there%2C+I%27m+Hamid+Raza+%F0%9F%91%8B;AI+Automation+Engineer;Building+AI+Agents+That+Work+24%2F7;Coding+the+Future%2C+One+Agent+at+a+Time)](https://github.com/hamidraza-bot)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=900&lines=Hi+there%2C+I%27m+Hamid+Raza+%F0%9F%91%8B;AI+Automation+Engineer;AI+Lead+Agent+%E2%80%94+Replies+in+60+Seconds;Building+AI+Agents+That+Work+24%2F7;Coding+the+Future%2C+One+Agent+at+a+Time)](https://github.com/hamidraza-bot)
 
-### AI Automation Engineer · AI Agents · Voice AI · n8n Workflows
+### AI Automation Engineer · AI Agents · n8n Workflows · Chatbots · RAG · LLM Systems
 
-**I help service businesses stop losing leads to missed calls and unanswered chats — with AI agents, voice receptionists, and n8n automations that run 24/7.**
+**I help businesses stop losing leads to slow follow-up — with AI agents, chatbots, voice receptionists and n8n automations that reply in under 60 seconds, 24/7.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hamid%20Raza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamid-raza-b4338938a)
 [![Upwork](https://img.shields.io/badge/Upwork-AI%20Automation%20Engineer-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~016420d484c7f28d4f)
-[![Fiverr](https://img.shields.io/badge/Fiverr-hamid__buildai-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/hamid_buildai)
+[![Fiverr](https://img.shields.io/badge/Fiverr-hamidraza462-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/hamidraza462)
 [![Email](https://img.shields.io/badge/Email-hamidgujjar.0017%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamidgujjar.0017@gmail.com)
 [![Followers](https://img.shields.io/github/followers/hamidraza-bot?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hamidraza-bot)
 
@@ -18,9 +18,26 @@
 
 ## 🔭 Currently
 
+- 🚀 **Shipped my flagship product** — the open-source **[AI Lead Qualification & Booking Agent](https://github.com/hamidraza-bot/ai-lead-qualification-agent)** (65 files, n8n + Make + Zapier)
 - **AI Intern** at **TXON Group Pvt. Ltd.** (Nov 2026 – Present) — building real AI systems in production-style workflows
+- **Python Programming Intern** at **CodeAlpha** (Nov – Dec 2026)
 - **Building in public** through my **30-Day AI Challenge** — one working AI system at a time
-- **Open for freelance work** — AI automation, chatbots & voice agents · **$20/hr on [Upwork](https://www.upwork.com/freelancers/~016420d484c7f28d4f)**
+- **Open for freelance work** — AI automation, AI agents, chatbots & voice agents · **$20/hr on [Upwork](https://www.upwork.com/freelancers/~016420d484c7f28d4f)**
+
+---
+
+## 🚀 Flagship Product: AI Lead Qualification & Booking Agent
+
+Businesses lose 30–50% of enquiries to slow follow-up. My agent answers **every lead in under 60 seconds** — then qualifies, books and follows up automatically.
+
+- ⚡ **Multi-channel capture** — website forms, Meta Lead Ads, WhatsApp, email → one pipeline
+- 🧠 **AI scoring 0–100** — strict-JSON LLM scoring against your ideal customer profile, with prompt-injection protection
+- 📅 **Auto booking** — hot leads get prefilled Calendly/Cal.com links; warm leads get a Day 0/2/5/10 nurture sequence
+- 🔁 **CRM sync + alerts** — HubSpot / Pipedrive / Google Sheets, Slack hot-lead cards, daily digest
+- 🛡️ **Production-grade** — 112-node n8n workflow, retries, rules-based fallback, audit log, Docker deployment kit
+- 🌍 **Multilingual** — replies in the lead's own language (English, Spanish, Arabic, Urdu…)
+
+**[Explore the repo →](https://github.com/hamidraza-bot/ai-lead-qualification-agent)** · **[Launch post on LinkedIn](https://www.linkedin.com/posts/hamid-raza-b4338938a_n8n-aiautomation-aiagents-share-7533619752095674369-c7QE/)**
 
 ---
 
@@ -31,18 +48,19 @@ I'm a **BS Computer Science student at Riphah International University** (Sahiwa
 **What I build:**
 
 - 🤖 **AI agents & chatbots** — lead capture, FAQ, and support bots for websites and WhatsApp
+- 🎯 **AI lead qualification systems** — instant replies, AI scoring, booking and CRM sync
 - 📞 **AI voice receptionists** — 24/7 inbound call handling for clinics, salons, HVAC & service businesses
 - 🔄 **n8n / Make / Zapier workflows** — lead routing, CRM updates, Google Sheets logging, email summaries
 - 🔍 **Lead automation** — business-listings scraping, enrichment, and outreach pipelines
 - 🌐 **Websites with AI built in** — landing pages and demos with working chatbots and automations
 
-> 💼 **Freelancer on [Upwork](https://www.upwork.com/freelancers/~016420d484c7f28d4f)** (AI Automation Engineer, $20/hr) and a seller on **[Fiverr](https://www.fiverr.com/hamid_buildai)** — AI chatbot development and business automation.
+> 💼 **Freelancer on [Upwork](https://www.upwork.com/freelancers/~016420d484c7f28d4f)** (AI Automation Engineer, $20/hr) and a seller on **[Fiverr](https://www.fiverr.com/hamidraza462)** — AI automation, AI agents and chatbot development.
 
 ---
 
 ## 🌟 Featured: Aria — AI Voice Receptionist (Full System)
 
-My best project so far: a **complete AI voice receptionist system** for local service businesses. A caller or visitor chats, Aria answers, books the appointment, and logs everything — 24/7.
+A **complete AI voice receptionist system** for local service businesses. A caller or visitor chats, Aria answers, books the appointment, and logs everything — 24/7.
 
 - 🖥️ **Runnable demo server** (Python, zero dependencies) — live chat, booking with reference numbers, simulated calls, call-log dashboard
 - ⚙️ **Production n8n workflow** — Webhook → AI Agent → Google Sheets → Gmail summary
@@ -54,27 +72,41 @@ My best project so far: a **complete AI voice receptionist system** for local se
 
 | Project | What it does | Stack |
 |---|---|---|
+| **[AI Lead Qualification & Booking Agent](https://github.com/hamidraza-bot/ai-lead-qualification-agent)** | Replies to every lead in <60s, AI-scores 0–100, books meetings, syncs to CRM — 65 files, n8n/Make/Zapier, deployment kit + sales kit | n8n, OpenAI, HubSpot, WhatsApp |
 | **[Aria — AI Voice Receptionist](https://github.com/hamidraza-bot/Ai-lead-bot)** | Answers every call 24/7, books appointments, logs every lead — full runnable system + n8n workflow. [Try it live](https://muse.ai/s/ai-receptionist-demo-bo6xruxzxjxzxz7xl/MFHMIoRafwIkYWJbyn6NgwLPnq03uU6PE797n4mp13U) | Python, n8n, OpenAI |
 | **[n8n AI Automation Templates](https://github.com/hamidraza-bot/n8n-ai-automation-templates)** | **7 production-ready workflows**: lead capture, voice receptionist, virtual assistant, SEO content engine, listings scraper, inventory sync, email assistant | n8n, OpenAI, Gemini, Google Sheets |
-| **[AI Lead Capture + Voice Receptionist](https://github.com/hamidraza-bot/n8n-ai-automation-templates/tree/main/01-ai-lead-capture-chatbot)** | Captures website leads into Sheets + email, and handles inbound calls with an AI voice agent | n8n, OpenAI, Google Sheets, Gmail |
 | **[HVAC Website with AI Chatbot](https://github.com/hamidraza-bot/1-way-heating-air)** | Demo site for a heating & air business — FAQ chatbot, guided service-request flow, n8n lead webhook | HTML, CSS, JavaScript, n8n |
 | **[AI Text Summarizer](https://github.com/hamidraza-bot/TextSumrizerTxon)** | Paste any text, get a one-sentence summary + 3 key takeaways | Python, OpenAI, Hugging Face |
 
-**More on GitHub:** [GTA-Style Portfolio](https://github.com/hamidraza-bot/hamidGTA-Style-Portfolio) (playable neon-noir developer portfolio) · [AI Engineer Portfolio](https://github.com/hamidraza-bot/Ai-Engineer-Portfolio) (3D-interactive portfolio, in progress) · [Hangman Game](https://github.com/hamidraza-bot/CodeAlpha_HungmanGame) (Python, OOP, difficulty levels & stats)
+**More on GitHub:** [GTA-Style Portfolio](https://github.com/hamidraza-bot/hamidGTA-Style-Portfolio) (playable neon-noir developer portfolio) · [AI Engineer Portfolio](https://github.com/hamidraza-bot/Ai-Engineer-Portfolio) (3D-interactive portfolio) · [Hangman Game](https://github.com/hamidraza-bot/CodeAlpha_HungmanGame) (Python, OOP, difficulty levels & stats)
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Services I Offer
+
+- 🎯 **AI lead generation & qualification automation** — instant replies, scoring, booking, CRM sync
+- 🤖 **AI chatbot development** — website, WhatsApp and RAG chatbots trained on your data
+- ⚙️ **n8n / Make / Zapier workflow automation** — API integrations, webhooks, data sync
+- 📞 **AI voice agents & receptionists** — 24/7 call answering and appointment booking
+- 📧 **AI email & CRM automation** — sorting, drafting, follow-ups, Sheets/HubSpot sync
+- 🌐 **AI-powered websites** — fast landing pages with chatbots built in
+
+---
+
+## 🧰 Tech Stack
 
 **AI & Automation**
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Anthropic Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=white)
 ![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=flat-square&logo=zapier&logoColor=white)
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)
 
 **Languages**
 
@@ -105,6 +137,7 @@ My best project so far: a **complete AI voice receptionist system** for local se
 | Role | Organisation | Period |
 |---|---|---|
 | **Artificial Intelligence (AI) Intern** | TXON Group Pvt. Ltd. · Remote | Nov 2026 – Present |
+| **Python Programming Intern** | CodeAlpha · Remote | Nov 2026 – Dec 2026 |
 | **AI Automation Certified** | n8n · Sahiwal, Pakistan · On-site | Aug 2026 – Present |
 | **Computer Science Student** | Riphah International University · Sahiwal | Oct 2025 – Present |
 
@@ -155,15 +188,17 @@ My best project so far: a **complete AI voice receptionist system** for local se
 
 ## 🤝 Let's Work Together
 
-Need an **AI chatbot**, a **voice receptionist**, or an **n8n automation** for your business? Let's talk:
+Losing leads to slow replies? Need an **AI lead agent**, a **chatbot**, a **voice receptionist**, or an **n8n automation**? Let's talk:
 
 - 💼 **Upwork:** [upwork.com/freelancers/~016420d484c7f28d4f](https://www.upwork.com/freelancers/~016420d484c7f28d4f) — AI Automation Engineer · $20/hr
-- 🛒 **Fiverr:** [fiverr.com/hamid_buildai](https://www.fiverr.com/hamid_buildai)
-- 💼 **LinkedIn:** [linkedin.com/in/hamid-raza-b4338938a](https://www.linkedin.com/in/hamid-raza-b4338938a) — 1,320 followers
+- 🛒 **Fiverr:** [fiverr.com/hamidraza462](https://www.fiverr.com/hamidraza462) — AI automation & chatbot gigs
+- 💼 **LinkedIn:** [linkedin.com/in/hamid-raza-b4338938a](https://www.linkedin.com/in/hamid-raza-b4338938a)
 - ✉️ **Email:** [hamidgujjar.0017@gmail.com](mailto:hamidgujjar.0017@gmail.com)
 
 <div align="center">
 
 *Small, useful work over vague claims.* 🚀
+
+<sub>AI Automation Engineer · n8n Expert · AI Agents · Chatbots · RAG · LLM Workflows · Lead Generation Automation · CRM Automation · WhatsApp Automation · Voice AI · Prompt Engineering · Agentic AI</sub>
 
 </div>
