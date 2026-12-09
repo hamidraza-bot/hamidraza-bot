@@ -1,14 +1,15 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=900&lines=Hi+there%2C+I%27m+Hamid+Raza+%F0%9F%91%8B;AI+Automation+Engineer;AI+Lead+Agent+%E2%80%94+Replies+in+60+Seconds;Building+AI+Agents+That+Work+24%2F7;Coding+the+Future%2C+One+Agent+at+a+Time)](https://github.com/hamidraza-bot)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=900&lines=Hi+there%2C+I%27m+Hamid+Raza+%F0%9F%91%8B;AI+Automation+Engineer;AI+Lead+Agent+%E2%80%94+Built+for+60-Second+Replies;Building+AI+Agents+That+Work+24%2F7;Coding+the+Future%2C+One+Agent+at+a+Time)](https://github.com/hamidraza-bot)
 
 ### AI Automation Engineer · AI Agents · n8n Workflows · Chatbots · RAG · LLM Systems
 
-**I help businesses stop losing leads to slow follow-up — with AI agents, chatbots, voice receptionists and n8n automations that reply in under 60 seconds, 24/7.**
+**I help businesses stop losing leads to slow follow-up — with AI agents, chatbots, voice receptionists and n8n automations built to reply in under 60 seconds, 24/7.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hamid%20Raza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamid-raza-b4338938a)
 [![Upwork](https://img.shields.io/badge/Upwork-AI%20Automation%20Engineer-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~016420d484c7f28d4f)
 [![Fiverr](https://img.shields.io/badge/Fiverr-hamidraza462-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/hamidraza462)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Demo-A3E635?style=for-the-badge&logo=vercel&logoColor=black)](https://ai-portfolio-2026-two.vercel.app)
 [![Email](https://img.shields.io/badge/Email-hamidgujjar.0017%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamidgujjar.0017@gmail.com)
 [![Followers](https://img.shields.io/github/followers/hamidraza-bot?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hamidraza-bot)
 
@@ -28,13 +29,13 @@
 
 ## 🚀 Flagship Product: AI Lead Qualification & Booking Agent
 
-Businesses lose 30–50% of enquiries to slow follow-up. My agent answers **every lead in under 60 seconds** — then qualifies, books and follows up automatically.
+Businesses lose 30–50% of enquiries to slow follow-up. My agent is built to answer **every lead in under 60 seconds** — then qualifies, books and follows up automatically.
 
 - ⚡ **Multi-channel capture** — website forms, Meta Lead Ads, WhatsApp, email → one pipeline
 - 🧠 **AI scoring 0–100** — strict-JSON LLM scoring against your ideal customer profile, with prompt-injection protection
 - 📅 **Auto booking** — hot leads get prefilled Calendly/Cal.com links; warm leads get a Day 0/2/5/10 nurture sequence
 - 🔁 **CRM sync + alerts** — HubSpot / Pipedrive / Google Sheets, Slack hot-lead cards, daily digest
-- 🛡️ **Production-grade** — 112-node n8n workflow, retries, rules-based fallback, audit log, Docker deployment kit
+- 🛡️ **Production-grade** — 180-node n8n system (5 workflows), retries, rules-based fallback, audit log, Docker deployment kit
 - 🌍 **Multilingual** — replies in the lead's own language (English, Spanish, Arabic, Urdu…)
 
 **[Explore the repo →](https://github.com/hamidraza-bot/ai-lead-qualification-agent)** · **[Launch post on LinkedIn](https://www.linkedin.com/posts/hamid-raza-b4338938a_n8n-aiautomation-aiagents-share-7533619752095674369-c7QE/)**
@@ -190,6 +191,7 @@ A **complete AI voice receptionist system** for local service businesses. A call
 
 Losing leads to slow replies? Need an **AI lead agent**, a **chatbot**, a **voice receptionist**, or an **n8n automation**? Let's talk:
 
+- 🌐 **Portfolio:** [ai-portfolio-2026-two.vercel.app](https://ai-portfolio-2026-two.vercel.app) — live demos, projects & services
 - 💼 **Upwork:** [upwork.com/freelancers/~016420d484c7f28d4f](https://www.upwork.com/freelancers/~016420d484c7f28d4f) — AI Automation Engineer · $20/hr
 - 🛒 **Fiverr:** [fiverr.com/hamidraza462](https://www.fiverr.com/hamidraza462) — AI automation & chatbot gigs
 - 💼 **LinkedIn:** [linkedin.com/in/hamid-raza-b4338938a](https://www.linkedin.com/in/hamid-raza-b4338938a)
