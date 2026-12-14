@@ -12,6 +12,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Demo-A3E635?style=for-the-badge&logo=vercel&logoColor=black)](https://ai-portfolio-2026-two.vercel.app)
 [![Email](https://img.shields.io/badge/Email-hamidgujjar.0017%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamidgujjar.0017@gmail.com)
 [![Followers](https://img.shields.io/github/followers/hamidraza-bot?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hamidraza-bot)
+[![Profile views](https://komarev.com/ghpvc/?username=hamidraza-bot&label=Profile%20views&color=0e75b6&style=for-the-badge)](https://github.com/hamidraza-bot)
 
 </div>
 
