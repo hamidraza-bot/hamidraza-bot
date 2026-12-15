@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T19:16:52.687Z",
+  "fetchedAt": "2026-12-15T19:21:46.688Z",
   "profile": {
     "login": "hamidraza-bot",
     "name": "Hamid Raza",
@@ -15,9 +15,9 @@
       "description": null,
       "stars": 0,
       "forks": 0,
-      "language": null,
+      "language": "JavaScript",
       "topics": [],
-      "pushedAt": "2026-12-14T13:15:06Z",
+      "pushedAt": "2026-12-15T19:21:19Z",
       "htmlUrl": "https://github.com/hamidraza-bot/hamidraza-bot"
     },
     {
@@ -301,10 +301,10 @@
     }
   ],
   "languages": {
-    "JavaScript": 95351,
+    "JavaScript": 142519,
+    "Python": 180189,
     "HTML": 196031,
     "CSS": 39805,
-    "Python": 178210,
     "Makefile": 821,
     "Dockerfile": 543,
     "TypeScript": 490652,
