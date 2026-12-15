@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T19:21:46.688Z",
+  "fetchedAt": "2026-12-15T19:26:31.540Z",
   "profile": {
     "login": "hamidraza-bot",
     "name": "Hamid Raza",
@@ -17,7 +17,7 @@
       "forks": 0,
       "language": "JavaScript",
       "topics": [],
-      "pushedAt": "2026-12-15T19:21:19Z",
+      "pushedAt": "2026-12-15T19:21:47Z",
       "htmlUrl": "https://github.com/hamidraza-bot/hamidraza-bot"
     },
     {
@@ -68,7 +68,14 @@
       "stars": 0,
       "forks": 0,
       "language": "HTML",
-      "topics": [],
+      "topics": [
+        "agency",
+        "ai-agents",
+        "ai-automation",
+        "landing-page",
+        "lead-generation",
+        "n8n"
+      ],
       "pushedAt": "2026-12-09T18:57:50Z",
       "htmlUrl": "https://github.com/hamidraza-bot/frontflow-labs"
     },
@@ -99,7 +106,15 @@
       "stars": 0,
       "forks": 0,
       "language": "TypeScript",
-      "topics": [],
+      "topics": [
+        "ai-automation",
+        "framer-motion",
+        "portfolio",
+        "react",
+        "tailwindcss",
+        "typescript",
+        "vite"
+      ],
       "pushedAt": "2026-12-09T14:57:15Z",
       "htmlUrl": "https://github.com/hamidraza-bot/ai-portfolio-2026"
     },
@@ -109,7 +124,20 @@
       "stars": 0,
       "forks": 0,
       "language": "JavaScript",
-      "topics": [],
+      "topics": [
+        "ai-agents",
+        "ai-automation",
+        "automation",
+        "chatbot",
+        "customer-support",
+        "llm",
+        "n8n",
+        "openai",
+        "pgvector",
+        "rag",
+        "shopify",
+        "supabase"
+      ],
       "pushedAt": "2026-12-07T22:02:46Z",
       "htmlUrl": "https://github.com/hamidraza-bot/ai-support-agent-rag"
     },
@@ -140,7 +168,13 @@
       "stars": 0,
       "forks": 0,
       "language": null,
-      "topics": [],
+      "topics": [
+        "ai",
+        "image-description",
+        "internship",
+        "ocr",
+        "python"
+      ],
       "pushedAt": "2026-11-28T18:40:58Z",
       "htmlUrl": "https://github.com/hamidraza-bot/TXON_03"
     },
@@ -150,7 +184,12 @@
       "stars": 0,
       "forks": 0,
       "language": null,
-      "topics": [],
+      "topics": [
+        "ai-assistant",
+        "chatbot",
+        "internship",
+        "python"
+      ],
       "pushedAt": "2026-11-28T18:40:41Z",
       "htmlUrl": "https://github.com/hamidraza-bot/TXON_04"
     },
@@ -160,7 +199,13 @@
       "stars": 0,
       "forks": 0,
       "language": "Python",
-      "topics": [],
+      "topics": [
+        "ai",
+        "document-qa",
+        "internship",
+        "python",
+        "tf-idf"
+      ],
       "pushedAt": "2026-11-28T18:40:32Z",
       "htmlUrl": "https://github.com/hamidraza-bot/TXON_02"
     },
@@ -170,7 +215,12 @@
       "stars": 0,
       "forks": 0,
       "language": null,
-      "topics": [],
+      "topics": [
+        "ai",
+        "internship",
+        "python",
+        "text-summarization"
+      ],
       "pushedAt": "2026-11-28T18:40:21Z",
       "htmlUrl": "https://github.com/hamidraza-bot/TXON_01"
     },
@@ -216,7 +266,7 @@
     },
     {
       "name": "n8n-ai-automation-templates",
-      "description": null,
+      "description": "7 production-ready n8n AI automation templates — lead capture, AI chatbots, CRM sync, voice receptionist and more.",
       "stars": 0,
       "forks": 0,
       "language": null,
@@ -234,7 +284,7 @@
     },
     {
       "name": "Ai-lead-bot",
-      "description": "## 🚀 Day 5 — Building an AI Lead Capture + Voice Receptionist System  What if a local service business could have an **AI front desk working 24/7**?  That’s exactly what I’m building.  For **Day 5**, I focused on turning a simple AI chatbot into a complete **lead capture system** for businesses like HVAC, dental, cleaning, roofing, and other loca",
+      "description": "AI Lead Capture + Voice Receptionist system built with n8n — answers, qualifies and books leads 24/7.",
       "stars": 0,
       "forks": 0,
       "language": "Python",
@@ -255,7 +305,13 @@
       "stars": 0,
       "forks": 0,
       "language": null,
-      "topics": [],
+      "topics": [
+        "ai-ml",
+        "portfolio",
+        "react",
+        "threejs",
+        "website"
+      ],
       "pushedAt": "2026-11-25T18:30:08Z",
       "htmlUrl": "https://github.com/hamidraza-bot/Ai-Engineer-Portfolio"
     },
@@ -285,7 +341,14 @@
       "stars": 0,
       "forks": 0,
       "language": "HTML",
-      "topics": [],
+      "topics": [
+        "css",
+        "html",
+        "hvac",
+        "javascript",
+        "landing-page",
+        "website"
+      ],
       "pushedAt": "2026-11-25T18:29:07Z",
       "htmlUrl": "https://github.com/hamidraza-bot/1-way-heating-air"
     },
