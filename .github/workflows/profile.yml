@@ -1,0 +1,57 @@
+name: Regenerate profile
+
+on:
+  schedule:
+    - cron: "17 */6 * * *" # every 6 hours
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "tokens.json"
+      - "assets-src/**"
+      - ".github/workflows/profile.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-regenerate
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow (portrait dithering)
+        run: pip install pillow
+
+      - name: Fetch real data + render cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/build.js
+
+      - name: Run tests
+        run: npm test
+
+      - name: Commit only if assets changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets data README.md
+          if git diff --cached --quiet; then
+            echo "No changes — nothing to commit."
+          else
+            git commit -m "chore(profile): regenerate cards [skip ci]"
+            git push
+          fi
