@@ -1,0 +1,17 @@
+{
+  "description": "Cinematic black + red terminal / pixel-matrix GitHub profile generator for hamidraza-bot",
+  "engines": {
+    "node": ">=20"
+  },
+  "name": "hamidraza-bot-profile",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.js",
+    "build:offline": "node scripts/build.js --offline",
+    "fetch": "node scripts/fetch.js",
+    "preview": "node scripts/preview.js",
+    "test": "node --test test/*.test.js"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}

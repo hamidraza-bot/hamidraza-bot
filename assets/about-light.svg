@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="376" viewBox="0 0 880 376" role="img" aria-label="About: feat(career): Datheon AI Startup Lab certified — Grade A+ (9.6/10); feat(portfolio): AI portfolio live + indexed on Google; feat(agent): AI Lead Qualification Agent — 180 nodes, 5 workflows; feat(rag): AI Customer Support Agent (RAG) shipped, 104-case eval; feat(internship): TXON AI Intern + CodeAlpha Python Intern; init: BS Computer Science @ Riphah International University">
+<title>About: feat(career): Datheon AI Startup Lab certified — Grade A+ (9.6/10); feat(portfolio): AI portfolio live + indexed on Google; feat(agent): AI Lead Qualification Agent — 180 nodes, 5 workflows; feat(rag): AI Customer Support Agent (RAG) shipped, 104-case eval; feat(internship): TXON AI Intern + CodeAlpha Python Intern; init: BS Computer Science @ Riphah International University</title>
+<style>
+text{font-family:'JetBrains Mono','Space Mono',ui-monospace,Menlo,Consolas,monospace}
+.fade{animation:assemble .5s ease backwards}
+@keyframes assemble{from{opacity:0}to{opacity:1}}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+.scan{animation:scan 7s linear infinite}
+@keyframes scan{from{transform:translateY(-80px)}to{transform:translateY(1200px)}}
+.pulse{animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){
+.fade,.blink,.scan,.pulse{animation:none!important}
+.fade{opacity:1}
+}
+</style>
+<rect width="880" height="376" fill="#f4efe6"/>
+<rect x="0.5" y="0.5" width="879" height="375" fill="none" stroke="#d8cfbc"/>
+<g class="fade"><rect x="32" y="30" width="12" height="12" fill="#d90f0f"/>
+<text x="56" y="42" font-size="15" fill="#5c5648">$</text>
+<text x="74" y="42" font-size="15" font-weight="bold" fill="#111111">git log --graph --oneline</text>
+<rect x="32" y="56" width="816" height="1" fill="#d8cfbc"/></g>
+<line x1="61" y1="88" x2="61" y2="330" stroke="#8f0a0a" stroke-width="2"/>
+<g class="fade" style="animation-delay:0.00s">
+<rect x="56" y="91" width="11" height="11" fill="#d90f0f" stroke="#d90f0f" stroke-width="2"/>
+<text x="84" y="100" font-size="13" fill="#ff2a2a">a1b2c3d</text>
+<text x="206" y="100" font-size="12" font-weight="bold" fill="#d90f0f">(HEAD -&gt; main)</text>
+<text x="84" y="120" font-size="14" fill="#111111">feat(career): Datheon AI Startup Lab certified — Grade A+ (9.6/10)</text>
+<text x="848" y="100" font-size="12.5" text-anchor="end" fill="#5c5648">Dec 2026</text>
+</g>
+<g class="fade" style="animation-delay:0.12s">
+<rect x="56" y="137" width="11" height="11" fill="#ece6da" stroke="#d90f0f" stroke-width="2"/>
+<text x="84" y="146" font-size="13" fill="#ff2a2a">e4f5a6b</text>
+
+<text x="84" y="166" font-size="14" fill="#111111">feat(portfolio): AI portfolio live + indexed on Google</text>
+<text x="848" y="146" font-size="12.5" text-anchor="end" fill="#5c5648">Dec 2026</text>
+</g>
+<g class="fade" style="animation-delay:0.24s">
+<rect x="56" y="183" width="11" height="11" fill="#ece6da" stroke="#d90f0f" stroke-width="2"/>
+<text x="84" y="192" font-size="13" fill="#ff2a2a">c7d8e9f</text>
+
+<text x="84" y="212" font-size="14" fill="#111111">feat(agent): AI Lead Qualification Agent — 180 nodes, 5 workflows</text>
+<text x="848" y="192" font-size="12.5" text-anchor="end" fill="#5c5648">Dec 2026</text>
+</g>
+<g class="fade" style="animation-delay:0.36s">
+<rect x="56" y="229" width="11" height="11" fill="#ece6da" stroke="#d90f0f" stroke-width="2"/>
+<text x="84" y="238" font-size="13" fill="#ff2a2a">0a1b2c3</text>
+
+<text x="84" y="258" font-size="14" fill="#111111">feat(rag): AI Customer Support Agent (RAG) shipped, 104-case eval</text>
+<text x="848" y="238" font-size="12.5" text-anchor="end" fill="#5c5648">Dec 2026</text>
+</g>
+<g class="fade" style="animation-delay:0.48s">
+<rect x="56" y="275" width="11" height="11" fill="#ece6da" stroke="#d90f0f" stroke-width="2"/>
+<text x="84" y="284" font-size="13" fill="#ff2a2a">d4e5f6a</text>
+
+<text x="84" y="304" font-size="14" fill="#111111">feat(internship): TXON AI Intern + CodeAlpha Python Intern</text>
+<text x="848" y="284" font-size="12.5" text-anchor="end" fill="#5c5648">Nov 2026</text>
+</g>
+<g class="fade" style="animation-delay:0.60s">
+<rect x="56" y="321" width="11" height="11" fill="#ece6da" stroke="#d90f0f" stroke-width="2"/>
+<text x="84" y="330" font-size="13" fill="#ff2a2a">b7c8d9e</text>
+
+<text x="84" y="350" font-size="14" fill="#111111">init: BS Computer Science @ Riphah International University</text>
+<text x="848" y="330" font-size="12.5" text-anchor="end" fill="#5c5648">2025</text>
+</g>
+<rect class="scan" x="0" y="0" width="880" height="56" fill="#d90f0f" opacity="0.035"/>
+</svg>
