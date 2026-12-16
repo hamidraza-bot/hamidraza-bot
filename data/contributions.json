@@ -1834,9 +1834,14 @@
       "date": "2026-12-15",
       "level": 0,
       "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "level": 1,
+      "count": 3
     }
   ],
   "current": 1,
   "longest": 4,
-  "total": 105
+  "total": 108
 }
