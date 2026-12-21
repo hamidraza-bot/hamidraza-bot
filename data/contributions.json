@@ -1827,11 +1827,11 @@
     },
     {
       "date": "2026-12-21",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 2
     }
   ],
-  "current": 0,
+  "current": 1,
   "longest": 4,
-  "total": 108
+  "total": 110
 }
