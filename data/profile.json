@@ -1,15 +1,35 @@
 {
-  "fetchedAt": "2026-12-21T15:25:02.569Z",
+  "fetchedAt": "2026-12-22T00:38:11.330Z",
   "profile": {
     "login": "hamidraza-bot",
     "name": "Hamid Raza",
-    "publicRepos": 23,
+    "publicRepos": 24,
     "followers": 0,
     "following": 0,
     "createdAt": "2026-08-05T17:01:32Z"
   },
   "totalStars": 0,
   "repos": [
+    {
+      "name": "agent-invoice",
+      "description": "AgentInvoice — premium headless invoicing SaaS for humans and AI agents: Next.js dashboard + MCP server with human approvals and audit log.",
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "pushedAt": "2026-12-21T21:19:24Z",
+      "htmlUrl": "https://github.com/hamidraza-bot/agent-invoice"
+    },
+    {
+      "name": "hamidraza-bot",
+      "description": null,
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "topics": [],
+      "pushedAt": "2026-12-21T15:25:03Z",
+      "htmlUrl": "https://github.com/hamidraza-bot/hamidraza-bot"
+    },
     {
       "name": "ecom-inventory-agent",
       "description": "Inventory Intelligence Agent — stockout risk, reorder quantities and human-approved PO drafts for e-commerce sellers (dbt + DuckDB + Python + Streamlit + n8n)",
@@ -51,16 +71,6 @@
       ],
       "pushedAt": "2026-12-21T13:02:01Z",
       "htmlUrl": "https://github.com/hamidraza-bot/ai-lead-qualification-agent"
-    },
-    {
-      "name": "hamidraza-bot",
-      "description": null,
-      "stars": 0,
-      "forks": 0,
-      "language": "JavaScript",
-      "topics": [],
-      "pushedAt": "2026-12-21T05:42:39Z",
-      "htmlUrl": "https://github.com/hamidraza-bot/hamidraza-bot"
     },
     {
       "name": "Datheon_AI_Startup_SaaS_Launch_Lab",
@@ -364,12 +374,12 @@
     }
   ],
   "languages": {
+    "JavaScript": 142519,
     "Python": 180189,
     "Makefile": 821,
     "Dockerfile": 543,
     "TypeScript": 490652,
     "Shell": 4958,
-    "JavaScript": 142519,
     "HTML": 196031,
     "CSS": 39805,
     "PLpgSQL": 25652
@@ -2209,11 +2219,16 @@
       {
         "date": "2026-12-21",
         "level": 1,
-        "count": 2
+        "count": 3
+      },
+      {
+        "date": "2026-12-22",
+        "level": 1,
+        "count": 1
       }
     ],
-    "current": 1,
+    "current": 2,
     "longest": 4,
-    "total": 110
+    "total": 112
   }
 }
