@@ -1,11 +1,11 @@
 {
-  "JavaScript": 142519,
+  "TypeScript": 902256,
+  "CSS": 43406,
+  "JavaScript": 144206,
+  "HTML": 196676,
   "Python": 180189,
   "Makefile": 821,
   "Dockerfile": 543,
-  "TypeScript": 490652,
   "Shell": 4958,
-  "HTML": 196031,
-  "CSS": 39805,
   "PLpgSQL": 25652
 }
